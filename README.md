@@ -26,6 +26,8 @@ El servidor web permite acceso sin autenticación. Para usarlo desde la TV, limi
 
 `node server/telegram-bot.mjs` lee `.private/telegram.json` con los campos `token`, `ownerId` numérico y `webUrl`. El comando `/renovar` valida el acceso antes de guardar. Recuperar una sesión caducada requiere los datos propios de la misma instalación en `.private/own-activation.json`. Guarda estos archivos solo en el servidor.
 
-## Créditos
+## Licencia y créditos
+
+El código de esta adaptación se distribuye bajo MIT. Los componentes externos conservan sus propias licencias.
 
 Adaptado de [XUPER-HYDRA-PORT-WEBOS](https://github.com/cristianco7/XUPER-HYDRA-PORT-WEBOS/tree/8987387a1202bb34acfbec21f736ab752693ea5e), con licencia MIT. Consulta [LICENSE](LICENSE) y [THIRD_PARTY.md](THIRD_PARTY.md).
