@@ -2,9 +2,19 @@
 
 Cliente web para navegadores Hisense VIDAA con servidor Node.js y bot opcional de Telegram.
 
+Para [explorar la API y probar el mando](API.md) basta con la demo local. Incluye un catálogo sintético, una serie con dos episodios y clips de prueba.
+
+```sh
+git clone https://github.com/Dasannn/hydra-hisense.git
+cd hydra-hisense
+npm run demo
+```
+
+Abre http://127.0.0.1:8921 con Node.js 22 o posterior. La demo funciona sin instalar paquetes ni configurar el proveedor.
+
 ## Arranque local
 
-Requiere Node.js 22 o posterior y FFmpeg con ffprobe en el PATH.
+Para reproducir fuentes reales instala también FFmpeg con ffprobe en el PATH.
 
 - `npm test` ejecuta las pruebas locales.
 - `npm run demo` abre el servidor de muestras sintéticas sin credenciales.

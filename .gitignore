@@ -1,4 +1,5 @@
 .private/
+vidaa-media-report.json
 .env*
 *.pem
 *.key

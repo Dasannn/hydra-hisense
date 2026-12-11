@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prueba multimedia VIDAA</title>
+<style>
+body{margin:3vh 4vw;background:#101722;color:#eef4ff;font:22px sans-serif}h1{font-size:32px;margin:0 0 12px}p{margin:10px 0;color:#b9c8dc}video{width:62vw;height:58vh;background:black;float:left;margin:12px 24px 12px 0}button{scroll-margin:12px;font:inherit;color:inherit;background:#26364c;border:3px solid transparent;border-radius:8px;padding:12px;margin:5px}button:focus{outline:3px solid #fdb54a}#state{white-space:pre-wrap;font:18px monospace;padding:16px;overflow:auto;max-height:45vh}#actions{clear:both}small{font-size:17px}
+</style>
+<h1>Prueba multimedia VIDAA</h1>
+<p>Vídeo sintético de 12 segundos con tono de audio. No conecta con Xuper ni requiere cuenta.</p>
+<video id="video" playsinline preload="metadata"></video>
+<div id="state" role="status"></div>
+<div id="actions">
+<button id="mp4">Probar MP4</button><button id="hls">Probar HLS nativo</button>
+<button id="pause">Pausa / continuar</button><button id="seek">Avanzar 5 s</button>
+<button id="sound">Confirmo que oigo el tono</button><button id="save">Guardar informe</button>
+</div>
+<p><small>Flechas: mover foco · OK: seleccionar · Atrás: detener. HLS usa el soporte nativo, sin biblioteca adicional. Una prueba local aprobada no certifica Xuper ni otros formatos.</small></p>
+<script src="probe.js"></script></html>
