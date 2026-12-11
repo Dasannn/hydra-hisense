@@ -1,0 +1,10 @@
+[Unit]
+Description=Renew the owner's Hydra provider session
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/hydra-hisense
+ExecStart=%h/.local/bin/node %h/hydra-hisense/server/heartbeat.mjs
+UMask=0077
+TimeoutStartSec=60

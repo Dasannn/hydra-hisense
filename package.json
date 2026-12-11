@@ -1,0 +1,13 @@
+{
+  "name": "hydra-hisense",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Cliente web para Hisense VIDAA con servidor independiente",
+  "scripts": {
+    "start": "node server/main.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node tests/preview.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

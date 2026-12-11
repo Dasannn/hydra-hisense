@@ -1,0 +1,10 @@
+[Unit]
+Description=Maintain Hydra session every two hours
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=2h
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

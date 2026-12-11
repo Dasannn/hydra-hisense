@@ -1,0 +1,16 @@
+[Unit]
+Description=Hydra Telegram on Raspberry
+After=hydra-hisense.service
+Wants=hydra-hisense.service
+
+[Service]
+WorkingDirectory=%h/hydra-hisense
+ExecStart=%h/.local/bin/node %h/hydra-hisense/server/telegram-bot.mjs
+Environment=NODE_ENV=production
+UMask=0077
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=10
+
+[Install]
+WantedBy=default.target

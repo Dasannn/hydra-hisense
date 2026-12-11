@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <title>Hydra · Hisense</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/vendor/hls.min.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header id="header">
+    <a class="brand" href="/" aria-label="Hydra, inicio">hydra<span>Hisense</span></a>
+    <nav aria-label="Catálogo">
+      <button id="nav-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>Buscar</button>
+      <button data-root="movies" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 10h18M7 5l3 5m4-5 3 5"/></svg>Películas</button>
+      <button data-root="series" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="m8 2 4 5 4-5"/></svg>Series</button>
+      <button data-root="anime" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 3 6 6 1-4.5 4.5 1 6-5.5-3-5.5 3 1-6L3 10l6-1z"/></svg>Anime</button>
+      <button data-root="kids" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 9h.01M16 9h.01M8 14c2 3 6 3 8 0"/></svg>Infantil</button>
+    </nav>
+    <form id="search-form" role="search" hidden><label class="sr-only" for="query">Buscar película o serie</label><div class="input-row"><input id="query" type="search" placeholder="Buscar película o serie" maxlength="120"><button type="submit">Buscar</button></div></form>
+  </header>
+  <main>
+    <section id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-heading"><h1 id="catalog-title">Películas</h1>
+        
+      </div>
+      <p id="notice" role="status" aria-live="polite"></p>
+      <section id="featured" class="featured" hidden aria-labelledby="featured-title"><img id="featured-art" alt=""><div class="featured-copy"><p id="featured-meta" class="muted"></p><h2 id="featured-title"></h2><p id="featured-description"></p><div class="featured-actions"><button id="featured-play" class="primary">Reproducir</button><button id="featured-open">M&#225;s informaci&#243;n</button></div></div></section>
+      <div id="results" class="shelves" aria-busy="false"></div>
+      <button id="more" hidden>Ver más</button>
+    </section>
+    <section id="detail" hidden aria-labelledby="detail-title">
+      <button id="back-detail" class="quiet">← Volver</button>
+      <div class="detail-layout"><img id="detail-art" alt="" hidden>
+        <div id="detail-cover" class="cover"></div>
+        <div class="detail-copy"><p id="detail-meta" class="muted"></p><h1 id="detail-title"></h1><p id="synopsis"></p><button id="watch" class="primary">Reproducir</button></div>
+      </div>
+      <section id="episode-section" aria-labelledby="episode-heading" hidden><div class="episode-heading"><h2 id="episode-heading">Episodios</h2><p id="episode-count" class="muted"></p></div><div id="seasons" class="seasons" aria-label="Temporadas"></div><ol id="episodes" class="episodes"></ol></section>
+    </section>
+    <section id="player" hidden aria-label="Reproductor">
+      <div id="stage"><video id="video" playsinline preload="metadata"></video><div id="captions" aria-hidden="true"></div>
+        <div id="player-ui"><div class="player-top"><button id="back-player">← Volver</button><p id="playing-title"></p></div>
+          <div class="player-bottom"><p id="player-message" role="status" aria-live="polite"></p><label class="sr-only" for="seek">Posición del vídeo</label><input id="seek" type="range" min="0" max="100" value="0" step="1"><div class="player-controls"><button id="toggle-play">Pausa</button><button id="rewind">−15 s</button><button id="forward">+15 s</button><span id="time">0:00</span><button id="quality" disabled>Calidad</button><button id="audio" hidden>Audio</button><button id="retry" hidden>Reintentar</button><button id="subtitles" disabled>Sin subtítulos</button><button id="fullscreen">Pantalla completa</button><button id="next" hidden>Siguiente episodio</button></div></div>
+        </div>
+      </div>
+    </section>
+    <p id="error" role="alert" hidden></p>
+  </main>
+  <footer id="footer"><div class="server-status"><span id="connection" role="status">Conectando…</span><span id="disk"></span></div><span>Flechas para moverte · OK para elegir · Atrás para volver</span><span>Basado en Xuper Port webOS</span></footer>
+</body>
+</html>

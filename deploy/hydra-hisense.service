@@ -1,0 +1,16 @@
+[Unit]
+Description=Hydra Hisense web
+
+[Service]
+WorkingDirectory=%h/hydra-hisense
+ExecStart=%h/.local/bin/node %h/hydra-hisense/server/main.mjs
+Environment=HOST=0.0.0.0
+Environment=PORT=8920
+Environment=NODE_ENV=production
+UMask=0077
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=20
+
+[Install]
+WantedBy=default.target

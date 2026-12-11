@@ -1,0 +1,11 @@
+.private/
+.env*
+*.pem
+*.key
+*.log
+node_modules/
+session*.json
+telegram*.json
+own-activation*.json
+*.apk
+*.ipk
